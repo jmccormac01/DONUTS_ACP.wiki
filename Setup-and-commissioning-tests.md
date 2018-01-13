@@ -8,7 +8,7 @@ Below is a series of tests to do when implementing donuts on a new telescope:
    1. Test ```acp_ag.py``` daemon in debugging mode with ```--debug``` (tests code structure)
    1. Test ```acp_ag.py``` daemon without debugging mode (check for orientation/scale errors, diverging etc)
 
-Once all thee above checks out the system is working in the zeroth order. Further optimisation can be done by:
+Once all the above checks are done the system is working in the zeroth order. Further optimisation can be done by:
 
    1. Test guiding at different declinations (checking if cos(dec) is working). 
    1. Adding the coordinate frame rotations for non-perfect RA/Dec --> X/Y orthogonality
